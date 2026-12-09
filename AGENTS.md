@@ -9,7 +9,7 @@ The list is generative image and video models, and products whose core is model-
 Out of scope:
 
 - Tools that author images or video as code and then render them, including Remotion, Motion Canvas, Manim, and HTML/CSS-to-image. Those belong in [awesome-agent-ecosystem](https://github.com/0xWelt/awesome-agent-ecosystem), Agent Services / Design (`contents/agent-services/design/`).
-- Models that drive agents. Those stay in awesome-agent-ecosystem LLMs (`contents/llms/`).
+- Models that drive agents. Those stay in [awesome-agent-ecosystem](https://github.com/0xWelt/awesome-agent-ecosystem) LLMs (`contents/llms/`).
 - Audio, speech, music, and 3D generation, for now.
 - Hardware. Hardware whose core selling point is AI belongs in [awesome-ai-hardware](https://github.com/0xWelt/awesome-ai-hardware).
 
@@ -46,6 +46,15 @@ Required frontmatter is `name` and `link`. Leave out a `command` field. Use the 
 This list does not use `tags`. Do not add a tag vocabulary.
 
 Do not hand-bump the `yaal` submodule from a contents change. The pin moves only when this list deliberately adopts a newer yaal commit.
+
+## Other lists
+
+The index of these yaal lists is [yaal](https://github.com/0xWelt/yaal). This list is generative image and video models, and products whose core is model-generated images or video. Do not add an entry here when it belongs in another list:
+
+- Tools that author images or video as code and then render them belong in [awesome-agent-ecosystem](https://github.com/0xWelt/awesome-agent-ecosystem), Agent Services / Design.
+- Models that drive agents belong in [awesome-agent-ecosystem](https://github.com/0xWelt/awesome-agent-ecosystem) LLMs.
+- Hardware whose core selling point is AI or an AI agent belongs in [awesome-ai-hardware](https://github.com/0xWelt/awesome-ai-hardware).
+- Reinforcement learning with LLMs belongs in [awesome-llm-rl](https://github.com/0xWelt/awesome-llm-rl).
 
 ## Toolchain
 
