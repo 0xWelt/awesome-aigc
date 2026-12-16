@@ -4,25 +4,28 @@
 
 This repository is awesome-aigc (`https://github.com/0xWelt/awesome-aigc`), one English list. The live site is `https://0xwelt.github.io/awesome-aigc/`.
 
-The list is generative image and video models, and products whose core is model-generated images or video. The name AIGC is broader than this list. Audio, speech, music, and 3D generation stay out for now.
+The list is generative image, video, music, and 3D models, real-time interactive world models, and products whose core is model-generated images, video, music, 3D, or interactive worlds. The name AIGC is broader than this list. Speech generation and recognition stay out for now.
 
 Out of scope:
 
 - Tools that author images or video as code and then render them, including Remotion, Motion Canvas, Manim, and HTML/CSS-to-image. Those belong in [awesome-agent-ecosystem](https://github.com/0xWelt/awesome-agent-ecosystem), Agent Services / Design (`contents/agent-services/design/`).
 - Models that drive agents. Those stay in [awesome-agent-ecosystem](https://github.com/0xWelt/awesome-agent-ecosystem) LLMs (`contents/llms/`).
-- Audio, speech, music, and 3D generation, for now.
+- Speech generation and recognition, for now.
 - Hardware. Hardware whose core selling point is AI belongs in [awesome-ai-hardware](https://github.com/0xWelt/awesome-ai-hardware).
 
 One item, one file. If a product generates both images and video, file it by what the vendor leads with, and do not copy the file.
 
 ## Taxonomy and placement
 
-Two sections, filed directly under `contents/`. Do not add another directory level.
+Five sections, filed directly under `contents/`. Do not add another directory level.
 
 - `contents/image-generation/` — image generation models and products whose core is model-generated images.
 - `contents/video-generation/` — video generation models and products whose core is model-generated video.
+- `contents/music-generation/` — music generation models and products whose core is model-generated music.
+- `contents/3d-generation/` — 3D generation models and products whose core is model-generated 3D assets.
+- `contents/world-models/` — real-time interactive world models and products whose core is a generated, interactive world.
 
-These two section folders are the taxonomy, including a section that has no entries yet. Keep the folder and its `_meta.md`. Do not add a third top-level section for a product that fits one of these two. yaal ignores a directory with no entries under it, so an empty section does not appear on the site until it has an entry.
+These five section folders are the taxonomy, including a section that has no entries yet. Keep the folder and its `_meta.md`. Do not add another top-level section for a product that fits one of these five. yaal ignores a directory with no entries under it, so an empty section does not appear on the site until it has an entry.
 
 Every folder has `_meta.md` with YAML `title:` and a short English description in the body. Put the product in the folder that matches what the vendor leads with. If a product generates both images and video, use the medium the vendor leads with, and do not copy the file.
 
